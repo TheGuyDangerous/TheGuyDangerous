@@ -1,4 +1,4 @@
-<img src="https://readme-typing-svg.herokuapp.com/?lines=Yoooo+,+I'm+Sannidhya;Associate+Software+Engineer+@rtCamp;G.C.E.+@GitHub+🚩+🚩;and+A+Public+Speaker+🎤&width=700&height=50&color=ffdc40&center=true" width="1000" style="margin-top:-5rem" alt="" align="center">
+<img src="https://readme-typing-svg.herokuapp.com/?lines=Yoooo+,+I'm+Sannidhya;Ml+Engineer+@Nestack;G.C.E.+@GitHub+🚩+🚩;and+A+Public+Speaker+🎤&width=700&height=50&color=ffdc40&center=true" width="1000" style="margin-top:-5rem" alt="" align="center">
 <hr>
 
 
@@ -28,11 +28,11 @@
 
 ```diff
 Hey, im Sannidhya 🔮
-+ Bulding @Nestack 💻 
++ Building @Nestack 💻 
 @@ VIT'25 🎓@@
 + Kotlin , Flutter , Next.Js
-- GitHub Campus Expert 🚩
-! Google Cloud Arcade Facilitator
+- Campus Expert @GitHub 🚩
+! 2x Google Cloud Arcade Facilitator
 # 👨‍💻 3x Hacktoberfest Repository maintainer
 @@ type `npx sannidhya` for a quick intro on your Terminal!🎓@@
 ```
