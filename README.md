@@ -2,7 +2,7 @@
 <hr>
 
 
-<a href="https://sannidhya.me/">
+<a href="https://sannnidhya.in/">
 <img src="https://github.com/TheGuyDangerous/TheGuyDangerous/assets/78858516/07158ae7-5ae1-492f-810e-40a996c02f8a?raw=true"  width="100%" alt="banner>
 
 
@@ -13,7 +13,7 @@
 <div align="center">
 
 
-  <p align="center"><a href="https://sannidhya.me"><img src="https://img.shields.io/website?label=Portfolio&style=for-the-badge&url=https%3A%2F%2Fsannidhya.me"></a> <a href="https://twitter.com/TheGuyDangerous"><img src="https://img.shields.io/twitter/follow/TheGuyDangerous?color=1DA1F2&logo=twitter&style=for-the-badge"></a>
+  <p align="center"><a href="https://sannnidhya.in/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-sannnidhya.in-brightgreen?style=for-the-badge"></a> <a href="https://x.com/TheGuyDangerous"><img alt="Follow @TheGuyDangerous on X" src="https://img.shields.io/badge/Follow-%40TheGuyDangerous-1DA1F2?style=for-the-badge&logo=x&logoColor=white"></a>
   
 </div>
 
@@ -49,10 +49,10 @@ Hey, im Sannidhya 🔮
 </div>
 
 <div align="center">
-<a href="https://sannidhya.me/"><img alt="Website" title="Website" src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white"/></a>
+<a href="https://sannnidhya.in/"><img alt="Website" title="Website" src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white"/></a>
 
  <a href="https://www.linkedin.com/in/sannidhyadubey"><img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-  <a href="https://twitter.com/TheGuyDangerous"><img alt="Twitter" title="Twitter" src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
+  <a href="https://x.com/TheGuyDangerous"><img alt="X (Twitter)" title="X (Twitter)" src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white"/></a>
    <a href="https://stackoverflow.com/users/19932155/sannidhya"><img alt="StackOverflow" title="StackOverflow" src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white"/></a>
   <a href="mailto:sannidhyadubey@gmail.com?subject=Hey%20Sannidhya&body=Hi%20there"><img alt="Gmail" title="Gmail" src="https://img.shields.io/badge/-Gmail-red?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
