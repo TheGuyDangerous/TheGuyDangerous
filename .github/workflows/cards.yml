@@ -1,12 +1,13 @@
 name: Refresh profile cards
 on:
   schedule:
-    - cron: "17 1 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
     paths: ["cards/**", ".github/workflows/cards.yml"]
 permissions:
+  actions: write
   contents: write
 concurrency: cards
 jobs:
@@ -30,5 +31,9 @@ jobs:
           git add .
           git commit -qm "Refresh profile cards"
           git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Keep the schedule active
+        run: gh workflow enable cards.yml --repo "$GITHUB_REPOSITORY"
         env:
           GH_TOKEN: ${{ github.token }}
