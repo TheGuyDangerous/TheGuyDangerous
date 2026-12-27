@@ -84,6 +84,7 @@ Hey, im Sannidhya 🔮
 | [ehabterra/apispec](https://github.com/ehabterra/apispec) ![Stars](https://img.shields.io/github/stars/ehabterra/apispec?style=flat&label=%E2%98%85&color=ffdc40) | OpenAPI specs generated from Go code | Fixed handler names in versioned packages | [#1147](https://github.com/ehabterra/apispec/pull/1147) |
 | [fbsamples/threads_api](https://github.com/fbsamples/threads_api) ![Stars](https://img.shields.io/github/stars/fbsamples/threads_api?style=flat&label=%E2%98%85&color=ffdc40) | Meta's sample app for the Threads API | Fixed a spelling mistake | [#6](https://github.com/fbsamples/threads_api/pull/6) |
 | [onecompiler/cheatsheets](https://github.com/onecompiler/cheatsheets) ![Stars](https://img.shields.io/github/stars/onecompiler/cheatsheets?style=flat&label=%E2%98%85&color=ffdc40) | Cheat sheets on OneCompiler | Added the Flutter and Dart cheat sheets | [#83](https://github.com/onecompiler/cheatsheets/pull/83), [#512](https://github.com/onecompiler/cheatsheets/pull/512) |
+| [nisrulz/flutter-examples](https://github.com/nisrulz/flutter-examples) ![Stars](https://img.shields.io/github/stars/nisrulz/flutter-examples?style=flat&label=%E2%98%85&color=ffdc40) | Example apps for Flutter | Added a sample app for the SliverAppBar widget | [#117](https://github.com/nisrulz/flutter-examples/pull/117) |
 
 <hr>
 
