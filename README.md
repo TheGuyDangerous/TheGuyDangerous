@@ -3,7 +3,7 @@
 
 
 <a href="https://sannnidhya.in/">
-<img src="https://github.com/TheGuyDangerous/TheGuyDangerous/assets/78858516/07158ae7-5ae1-492f-810e-40a996c02f8a?raw=true"  width="100%" alt="banner>
+<img src="projects.jpg" width="100%" alt="Projects by Sannidhya">
 
 
   </a>
@@ -88,6 +88,19 @@ Hey, im Sannidhya 🔮
     <a href="https://github.com/TheGuyDangerous/Voicerra"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/voicerra.svg" width="400" alt="Voicerra"></a>
     <a href="https://github.com/TheGuyDangerous/FoodCoders"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/foodcoders.svg" width="400" alt="FoodCoders"></a>
   </p>
+
+<details align="center">
+  <summary><b> More </b></summary>
+  <br>
+  <p align="center">
+    <a href="https://github.com/TheGuyDangerous/Freelexity"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/freelexity.svg" width="400" alt="Freelexity"></a>
+    <a href="https://github.com/TheGuyDangerous/Syncy"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/syncy.svg" width="400" alt="Syncy"></a>
+    <a href="https://github.com/TheGuyDangerous/Claudamangala"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/claudamangala.svg" width="400" alt="Claudamangala"></a>
+    <a href="https://github.com/TheGuyDangerous/SannDrive"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/sanndrive.svg" width="400" alt="SannDrive"></a>
+    <a href="https://github.com/TheGuyDangerous/TheatreTime"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/theatretime.svg" width="400" alt="TheatreTime"></a>
+    <a href="https://github.com/TheGuyDangerous/Crushifier"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/crushifier.svg" width="400" alt="Crushifier"></a>
+  </p>
+</details>
 </div>
 
 
