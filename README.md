@@ -78,11 +78,9 @@ Hey, im Sannidhya 🔮
 <hr>
 
 
+## Showcase ⚡
+
 <div align="center">
-
-  ### ⚡ Showcase 
-
-<br>
 
   <p align="center">
     <a href="https://github.com/TheGuyDangerous/Voicerra"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/voicerra.svg" width="400" alt="Voicerra"></a>
@@ -104,11 +102,9 @@ Hey, im Sannidhya 🔮
 </div>
 
 
+## Popular Repos I Have Merged In 🔀
+
 <div align="center">
-
-  ### 🔀 Popular repos I have merged in
-
-<br>
 
   <p align="center">
     <a href="https://github.com/ehabterra/apispec/pull/1147"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/apispec.svg" width="400" alt="ehabterra/apispec"></a>
@@ -119,7 +115,7 @@ Hey, im Sannidhya 🔮
 </div>
 
 
-### 🏆 GitHub Status
+## GitHub Stats 🏆
 
 <div align="center">
 
