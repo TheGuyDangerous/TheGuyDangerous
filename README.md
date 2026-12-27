@@ -84,9 +84,10 @@ Hey, im Sannidhya 🔮
 
 <br>
 
-  <p align="center"> <a href="https://github.com/TheGuyDangerous/FoodCoders"><img src="https://github-readme-stats.vercel.app/api/pin/?username=TheGuyDangerous&show_icons=true&theme=midnight-purple&hide_border=true&amp;repo=FoodCoders" alt="Readme Card"></a>
-                <a href="https://github.com/TheGuyDangerous/Voicerra"><img src="https://github-readme-stats.vercel.app/api/pin/?username=TheGuyDangerous&show_icons=true&theme=midnight-purple&hide_border=true&amp;repo=Voicerra" alt="Readme Card"></a>
-            </p>
+  <p align="center">
+    <a href="https://github.com/TheGuyDangerous/Voicerra"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/voicerra.svg" width="400" alt="Voicerra"></a>
+    <a href="https://github.com/TheGuyDangerous/FoodCoders"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/foodcoders.svg" width="400" alt="FoodCoders"></a>
+  </p>
 </div>
 
 
@@ -97,10 +98,10 @@ Hey, im Sannidhya 🔮
 <br>
 
   <p align="center">
-    <a href="https://github.com/ehabterra/apispec/pull/1147"><img src="merged/apispec.svg" width="400" alt="ehabterra/apispec"></a>
-    <a href="https://github.com/fbsamples/threads_api/pull/6"><img src="merged/threads_api.svg" width="400" alt="fbsamples/threads_api"></a>
-    <a href="https://github.com/onecompiler/cheatsheets/pulls?q=is%3Apr+is%3Amerged+author%3ATheGuyDangerous"><img src="merged/cheatsheets.svg" width="400" alt="onecompiler/cheatsheets"></a>
-    <a href="https://github.com/nisrulz/flutter-examples/pull/117"><img src="merged/flutter-examples.svg" width="400" alt="nisrulz/flutter-examples"></a>
+    <a href="https://github.com/ehabterra/apispec/pull/1147"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/apispec.svg" width="400" alt="ehabterra/apispec"></a>
+    <a href="https://github.com/fbsamples/threads_api/pull/6"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/threads_api.svg" width="400" alt="fbsamples/threads_api"></a>
+    <a href="https://github.com/onecompiler/cheatsheets/pulls?q=is%3Apr+is%3Amerged+author%3ATheGuyDangerous"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/cheatsheets.svg" width="400" alt="onecompiler/cheatsheets"></a>
+    <a href="https://github.com/nisrulz/flutter-examples/pull/117"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/flutter-examples.svg" width="400" alt="nisrulz/flutter-examples"></a>
   </p>
 </div>
 
@@ -110,8 +111,8 @@ Hey, im Sannidhya 🔮
 <div align="center">
 
 <p align="center">
-  <a href="https://github.com/TheGuyDangerous"><img src="https://github-readme-streak-stats.herokuapp.com?user=TheGuyDangerous&theme=highcontrast" alt="Github Streak Stats" width="370"></a>
-  <a href="https://github.com/TheGuyDangerous"><img src="https://github-readme-stats.vercel.app/api?username=TheGuyDangerous&theme=highcontrast&show_icons=true&count_private=true&include_all_commits=true" alt="Github Stats" width="350"></a>
+  <img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/streak.svg" width="400" alt="Contribution streak">
+  <img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/numbers.svg" width="400" alt="GitHub numbers">
 </p>
 
 </div>
@@ -125,12 +126,10 @@ Hey, im Sannidhya 🔮
 	
   <br />
 <p align="center">
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TheGuyDangerous&theme=highcontrast">
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TheGuyDangerous&theme=highcontrast">
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TheGuyDangerous&theme=highcontrast">
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=TheGuyDangerous&theme=highcontrast">
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TheGuyDangerous&theme=highcontrast&utcOffset=8">
-	
+  <img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/year.svg" width="806" alt="Contributions in the last 12 months">
+  <img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/languages-repos.svg" width="400" alt="Repositories by language">
+  <img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/languages-commits.svg" width="400" alt="Commits by language">
+  <img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/clock.svg" width="806" alt="Hours of the day with the most commits">
 </p>
 </details>
 <hr>
