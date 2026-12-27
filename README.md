@@ -107,7 +107,7 @@ Hey, im Sannidhya 🔮
 <div align="center">
 
   <p align="center">
-    <a href="https://github.com/ehabterra/apispec/pull/1147"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/apispec.svg" width="400" alt="ehabterra/apispec"></a>
+    <a href="https://github.com/ehabterra/apispec/pulls?q=is%3Apr+is%3Amerged+author%3ATheGuyDangerous"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/apispec.svg" width="400" alt="ehabterra/apispec"></a>
     <a href="https://github.com/fbsamples/threads_api/pull/6"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/threads_api.svg" width="400" alt="fbsamples/threads_api"></a>
     <a href="https://github.com/onecompiler/cheatsheets/pulls?q=is%3Apr+is%3Amerged+author%3ATheGuyDangerous"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/cheatsheets.svg" width="400" alt="onecompiler/cheatsheets"></a>
     <a href="https://github.com/nisrulz/flutter-examples/pull/117"><img src="https://raw.githubusercontent.com/TheGuyDangerous/TheGuyDangerous/cards/flutter-examples.svg" width="400" alt="nisrulz/flutter-examples"></a>
