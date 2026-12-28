@@ -5,6 +5,7 @@ MERGED = [
     ("ehabterra/apispec", "APISPEC", "OpenAPI specs straight from Go code", [1147, 1154], LIME, "GO"),
     ("fbsamples/threads_api", "META", "Threads API, official sample app", [6], LAVENDER, "meta.png"),
     ("onecompiler/cheatsheets", "ONECOMPILER", "Developer cheat sheets", [83, 512], MINT, "onecompiler.png"),
+    ("thedotmack/claude-mem", "CLAUDE MEM", "Memory for coding agents", [8325], CORAL, "claude-mem.png"),
     ("nisrulz/flutter-examples", "FLUTTER EXAMPLES", "Example apps for Flutter devs", [117], YELLOW, FLUTTER),
     ("letsar/flutter_slidable", "FLUTTER SLIDABLE", "Swipe actions for Flutter lists", [570], CORAL, FLUTTER),
 ]
