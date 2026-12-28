@@ -4,9 +4,9 @@ FLUTTER = '<svg x="-24" y="-26" width="48" height="52" viewBox="0 0 24 24"><path
 MERGED = [
     ("ehabterra/apispec", "APISPEC", "OpenAPI specs straight from Go code", [1147, 1154], LIME, "GO"),
     ("fbsamples/threads_api", "META", "Threads API, official sample app", [6], LAVENDER, "meta.png"),
+    ("onecompiler/cheatsheets", "ONECOMPILER", "Developer cheat sheets", [83, 512], MINT, "onecompiler.png"),
     ("nisrulz/flutter-examples", "FLUTTER EXAMPLES", "Example apps for Flutter devs", [117], YELLOW, FLUTTER),
     ("letsar/flutter_slidable", "FLUTTER SLIDABLE", "Swipe actions for Flutter lists", [570], CORAL, FLUTTER),
-    ("onecompiler/cheatsheets", "ONECOMPILER", "Developer cheat sheets", [83, 512], MINT, "onecompiler.png"),
 ]
 STAMP = ".stamp{animation:s .5s ease-out .3s both}@keyframes s{from{transform:scale(1.8);opacity:0}}"
 
