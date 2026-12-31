@@ -1,6 +1,7 @@
 from common import *
 
 FLUTTER = '<svg x="-24" y="-26" width="48" height="52" viewBox="0 0 24 24"><path fill="#027DFD" d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"/></svg>'
+HTMLUNIT = '<svg x="-30" y="-11" width="60" height="22" viewBox="0 0 169 62"><path fill="#4C8100" d="M24 0h13L13 31l24 31H24L0 31zM122 0h7l-16 62h-7zM132 0h13l24 31-24 31h-13l24-31z"/><path fill="#FF6A00" d="M49 2h8v25h30V2h8v58h-8V34H57v26h-8z"/></svg>'
 MERGED = [
     ("ehabterra/apispec", "APISPEC", "OpenAPI specs straight from Go code", [1147, 1154], LIME, "GO"),
     ("fbsamples/threads_api", "META", "Threads API, official sample app", [6], LAVENDER, "meta.png"),
@@ -10,6 +11,7 @@ MERGED = [
     ("MontFerret/ferret", "FERRET", "Query language for web data", [1261], MINT, "ferret.png"),
     ("nisrulz/flutter-examples", "FLUTTER EXAMPLES", "Example apps for Flutter devs", [117], YELLOW, FLUTTER),
     ("letsar/flutter_slidable", "FLUTTER SLIDABLE", "Swipe actions for Flutter lists", [570], CORAL, FLUTTER),
+    ("HtmlUnit/htmlunit", "HTMLUNIT", "GUI-less browser for Java programs", [1247], LIME, HTMLUNIT),
 ]
 STAMP = ".stamp{animation:s .5s ease-out .3s both}@keyframes s{from{transform:scale(1.8);opacity:0}}"
 
